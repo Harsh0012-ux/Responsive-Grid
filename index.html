@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cozy Café — Responsive Grid</title>
+
+  <!-- Google Fonts: Poppins (UI), Cormorant Garamond (display) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header" role="banner">
+      <div class="logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Harsh Singh 
+            MCA(AI/ML)</span>
+      </div>
+    </header>
+
+    <nav class="menu" role="navigation" aria-label="Main menu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+    </nav>
+
+    <section class="hero" id="home" role="region" aria-label="Hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <h1>Slow Sips. Warm Vibes.</h1>
+        <p>Handcrafted coffee · Cozy corners · Local beans</p>
+        <a class="cta" href="#menu">See Our Menu</a>
+      </div>
+    </section>
+
+    <main class="main" id="about" role="main">
+      <h2>About Our Café</h2>
+      <p>We roast locally and pull every shot with care. Cozy seating, vintage decor, and a mellow playlist — your second home on the corner.</p>
+      <p>We source ethically and craft seasonal drinks. Pop in for a pour-over, a creamy cappuccino, or a house-special cold brew.</p>
+      <p class="signature">— Barista Team</p>
+    </main>
+
+    <aside class="image" aria-hidden="true"></aside>
+
+    <section class="banner" id="menu" role="region" aria-label="Special offer">
+      <div class="banner-content">
+        <h3>Seasonal Brew: Bourbon-Caramel Cold Brew</h3>
+        <button class="btn-get">Order Now</button>
+      </div>
+    </section>
+
+    <aside class="extra" id="visit" role="complementary">
+      <h3>Why Choose Us?</h3>
+      <ul>
+        <li>Single-origin beans</li>
+        <li>Handmade pastries</li>
+        <li>Ambient space for work and chats</li>
+      </ul>
+      <p class="hours"><strong>Open:</strong> 8AM – 10PM</p>
+    </aside>
+  </div>
+</body>
+</html>
